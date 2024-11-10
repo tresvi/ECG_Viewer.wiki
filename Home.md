@@ -1,6 +1,7 @@
 # ECG Viewer
 
 ECG Viewer es un software de captura, manipulación, visualizacion, filtrado y sintesis de señales inicialmente pensado para señales electrocardiográficas, pero posteriormente adaptado a para aceptar todo tipo de señales, brindando herramientas para el desarrollo electrónico y la simulación en Proteus.  
+**[Descargar la ultima versión](https://github.com/tresvi/ECG_Viewer/releases )**
 
 ![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16)  
 
@@ -39,12 +40,10 @@ Son las herramientas de mayor utilidad a la hora de analizar y modificar la grá
 ![image](https://github.com/user-attachments/assets/06d7dfd6-4223-42a7-a0be-cc5db6639db3)
 
 
-### Reset Zoom
-![image](https://github.com/user-attachments/assets/bf3bea98-9ce1-4428-b23b-9896dc4e26d2)  
+### 1. Reset Zoom  ![image](https://github.com/user-attachments/assets/6dd52b90-8507-48d4-b9d8-9a10314dfbe8)  
 Para deshacer el zoom, puede presionar el botón "Reset Zoom".  Permite deshacer el zoom, y mostrar toda la gráfica en una pantalla.
 
-### Regla
-![image](https://github.com/user-attachments/assets/5ef58ba3-0131-4918-b11e-10278c740235)  
+### 2. Regla y cursor  ![image](https://github.com/user-attachments/assets/7fb7332f-d755-4ac5-902b-708468a40f0d)
 Para activar la regla, deberá presionar el boton "Regla" en la barra de herramientas. El botón quedará presionado y mientras esté presionado, **la funcionalidad de Zoom permanecerá desactivada** para dejar paso a la de la regla.  
 De manera similar al zoom, podrá seleccionar un area sobre el gráfico, en ella se visualizará un recuadro en donde se detallará con presición los valores del segmento de tiempo (horizontal) y de amplitud (vertical) encuadrada. Esta herramienta permitirá medir con mucha mayor precisión y rapidez estas variables que si se tratara de usar la escala del gráfico.
 ![image](https://github.com/user-attachments/assets/0bcbce39-1190-45cf-b2bc-47c223f85105)  
@@ -53,15 +52,19 @@ De manera similar al zoom, podrá seleccionar un area sobre el gráfico, en ella
 Con la función de regla, también se activa la función de Cursor. Si en lugar de seleccionar un area con el mouse, simplemente se hace clic en un punto de la gráfica, dicho punto de marcará con una interseccion de líneas y el valor exacto de dicho punto (tiempo y amplitud) se mostrará en la barra de herramientas.  
 ![image](https://github.com/user-attachments/assets/131a1514-c0f1-4bbd-8ac8-7f68dbb0f37a)  
 
-Para editar/eliminar estos puntos, utilizar la función "Administrar Marcadores" de la barra de herramientas.  
-![image](https://github.com/user-attachments/assets/b3f1c0f0-c44a-46ff-8d69-23f382bf49f2)
+### 3. Configuración de grilla  ![image](https://github.com/user-attachments/assets/81e72c74-7296-485f-9dbe-b438ff619a40)
+Establece la grilla con las divisiones estandar de un ECG
 
-### Tijera
-![image](https://github.com/user-attachments/assets/b8373be0-32d0-4e00-b460-7ec58e348629)  
+### 4. Tijera  ![image](https://github.com/user-attachments/assets/6082341e-4795-4124-9d0f-89619bfb6c74)
 La herramienta tijera sirve para recortar el gráfico en caso de querer conservar solo algun segmento de él. El recorte se hará en la porción visualizada del mismo, es decir, se deberá hacer zoom sobre la parte que se desee conservar, luego presionar el boton de la tijera para solo conservar dicha parte y descartar el resto. Al recortarlo, se preguntará si se desea reiniciar el tiempo a 0 en el comienzo del gráfico.
 
-### Configuración de Ejes
-![image](https://github.com/user-attachments/assets/be533484-1124-46a1-b46a-e31bfe62a9ad)  
+### 5. Administrar Marcadores  ![image](https://github.com/user-attachments/assets/9c67a816-13e7-416f-9676-26b90065fd17)
+Permite abrir la lista de marcadores colocados en el gráfico y editarlos/eliminarlos.
+
+### 6. Ajustes de Captura  ![image](https://github.com/user-attachments/assets/4a65be8d-e887-42f9-a6ee-0dd9f86ac84c)
+Permite configurar los parámetros relacionados a la caprura como la calibración. Debido a su importancia, se tratará en una sección dedicada.
+
+### 7. Configuración de Ejes  ![image](https://github.com/user-attachments/assets/96656b0b-ad9d-482e-bc01-cf4044c2b79f)
 Permite configurar si la escala en Y se configurará de manera automática, o bien, que escala se desea utilizar.  
 
 ![image](https://github.com/user-attachments/assets/bbddad3f-95af-430a-9fc0-cb6c06f2693b)  
