@@ -68,7 +68,7 @@ En la barra de herramientas se encuentra la sección de herramientas de Importac
 
 Dichas herramientas se detallan a continuación
 
-### 1-Importación desde archivo XLSX  
+### 1-Importación desde archivo XLSX  ![image](https://github.com/user-attachments/assets/468c299d-8b0b-40aa-89e8-49bbd7301a48)  
 Permite importar datos desde archivos de Excel formato XLSX. Para que los archivos sean compatibles deben tener un formato determinado. 
 * En la 1er columna de la izquierda, se deberán encontrar los valores de tiempo, con intervalos regulares entre celda y celda para que sea correctamente interpretado (es decir por ejemplo 1, 2, 3 o 0.5, 1.0, 1.5, etc).
 * En la 2da columna se deberán encontrar los valores del eje Y. No se requiere nada en particular sobre estos valores.
@@ -76,26 +76,28 @@ A continuación se muestra un ejemplo.
 ![image](https://github.com/user-attachments/assets/70e78bb9-0cd0-4d60-9787-7eca33d306e7)
 * Adicionalmente de forma opcional si se desea, se puede poner **solo en cada celda de la primera fila** un titulo en la primer fila de cada columna, como por ejemplo "Tiempo" y "Valores". El programa simplemente los ignorará y cargará el resto de los datos normalmente.
 Dicho archivo se interpretará como una señal capturada, lo cual después permitirá exportarla a Proteus para simularla, o bien a una tabla estilo C/C++ o assembler para sintetizarla.
-### 2-Exportación a Excel formato XLSX
+
+### 2-Exportación a Excel formato XLSX  ![image](https://github.com/user-attachments/assets/be43a744-a37b-4d00-8f8d-65aed3acf82f)  
 Permite exportar los datos capturados a formato excel para utilizarlo en otras aplicaciones. El formato de exportación es identico al solicitado en la "Importación de XLSX"
-### 3-Exportación a tabla de C/C++
+
+### 3-Exportación a tabla de C/C++  ![image](https://github.com/user-attachments/assets/5bba5c40-512e-44b3-af64-192e9acd400f)
 Esta función permite la sintesis de la señal en microcontroladores con compiladores escritos en C/C++ generando una tabla para incluir en el codigo fuente. La amplia mayoria de los microcontroladores comerciales poseen algun compilador en estos lenguajes. Mas adelante se dedicará una sección especial para esta herramienta.
-### 4-Exportación a File generator de Proteus
+
+### 4-Exportación a File generator de Proteus  ![image](https://github.com/user-attachments/assets/f64cfa4a-e235-421d-b7a7-7959ccac9236)
 Exporta la señal a un archivo compatible con el generador del tipo file de Proteus para poder incluirla en una simulación. Mas adleante se dedicará una sección epsecial a esta funcionalidad.
 
-## Herramientas de Señal
+## Herramientas de Análisis y Filtrado de Señal
 En la parte inferior de la pantalla se encuentra la sección de "Análisis y filtrado de señal". En ellas se encuentran las herramientas fundamental para el estudio y el acondicionamiento de las mismas.  
 
-### Filtro Pasabajo de 50Hz
-![image](https://github.com/user-attachments/assets/9a5645d2-2bcd-45dc-b77f-893523b8e836)  
+![image](https://github.com/user-attachments/assets/1e518222-cd75-4fc9-916a-9eac1e60a267)
+
+### 1. Filtro Pasabajo de 50Hz
 Dado que las frecuencias que mayor interferencias causan son las de red, las cuales normalmente suelen ser de 50Hz o 60Hz según el país, se dejan un acceso directo a un filtro pasa bajo de 49Hz, el cual descartará las frecuencias mayores a 49Hz, incluidas las mencionadas frecuencias.
 
-### Filtros Avanzados
-![image](https://github.com/user-attachments/assets/84db9460-2de0-49cb-a822-53cf61829dba)  
+### 2. Filtros Avanzados
 Permite acceder a la consola de filtros personalizados que se verá mas adelante.
 
-### Vista de espectro
-![image](https://github.com/user-attachments/assets/58efc593-cadb-4729-9af2-7d309107cfca)  
+### 3. Vista de espectro
 Permite visualizar el espectro de la señal, lo cual es de una gran utilidad para identificar señales de ruido que contaminan la señal original a analizar. A continuación se muestra el espectro de una señal ECG en la cual se observa una componente de 50Hz la cual es un claro ruido sobre la misma.
 ![image](https://github.com/user-attachments/assets/a70626df-9218-434a-adb7-cd47caf80782)  
 
