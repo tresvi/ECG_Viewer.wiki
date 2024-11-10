@@ -23,11 +23,21 @@ La visualizacion durante la captura solo mostrará un numero fijo maximo de mues
 Para finalizar la captura, presionar el botón "Finalizar Lectura".
 
 
-## Herramientas de visualización
-Son las herramientas de mayor utilidad a la hora de analizar y modificar la gráfica.
+## Herramientas Básicas
 
-### Zoom horizontal
-El sistema cuenta unicamente con zoom horizontal y se encuentra habilitado por default. Para realizar zoom sobre una señal, alcanza sigtuarse sobre el lugar donde se quiere empezar a hacer zoom, presionar el boton izquierdo del mouse y sin soltar, desplazar hasta el final de la seccion a hacer zoom y soltar. 
+### Zoom Horizontal
+El sistema cuenta unicamente con zoom horizontal y se encuentra habilitado por default. Para realizar zoom sobre una señal, alcanza situarse sobre el lugar donde se quiere empezar a hacer zoom, presionar el boton izquierdo del mouse y sin soltar, desplazar hasta el final de la seccion a hacer zoom y soltar. 
+
+### Marcadores
+Para colocar marcas en el gráfico, dar **clic derecho** en la gráfica sobre el punto deseado. Esto colocará una linea punteada vertical marcando el lugar, y habilitará la posibilidad de ingresar un texto descriptivo sobre la marca.  
+![image](https://github.com/user-attachments/assets/ad59da51-0a16-465e-859c-da38e1c15b4f)  
+Dichos puntos quedarán fijos a la gráfica en la coordenada en la cual se creó, con el comentario resumido al costado.
+
+## Herramientas de visualización
+Son las herramientas de mayor utilidad a la hora de analizar y modificar la gráfica.  
+
+![image](https://github.com/user-attachments/assets/06d7dfd6-4223-42a7-a0be-cc5db6639db3)
+
 
 ### Reset Zoom
 ![image](https://github.com/user-attachments/assets/bf3bea98-9ce1-4428-b23b-9896dc4e26d2)  
@@ -43,10 +53,6 @@ De manera similar al zoom, podrá seleccionar un area sobre el gráfico, en ella
 Con la función de regla, también se activa la función de Cursor. Si en lugar de seleccionar un area con el mouse, simplemente se hace clic en un punto de la gráfica, dicho punto de marcará con una interseccion de líneas y el valor exacto de dicho punto (tiempo y amplitud) se mostrará en la barra de herramientas.  
 ![image](https://github.com/user-attachments/assets/131a1514-c0f1-4bbd-8ac8-7f68dbb0f37a)  
 
-### Marcadores
-Para colocar marcas en el gráfico, dar **clic derecho** en la gráfica sobre el punto deseado. Esto colocará una linea punteada vertical marcando el lugar, y habilitará la posibilidad de ingresar un texto descriptivo sobre la marca.  
-![image](https://github.com/user-attachments/assets/ad59da51-0a16-465e-859c-da38e1c15b4f)  
-Dichos puntos quedarán fijos a la gráfica en la coordenada en la cual se creó.
 Para editar/eliminar estos puntos, utilizar la función "Administrar Marcadores" de la barra de herramientas.  
 ![image](https://github.com/user-attachments/assets/b3f1c0f0-c44a-46ff-8d69-23f382bf49f2)
 
