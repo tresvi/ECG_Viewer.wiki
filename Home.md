@@ -62,7 +62,7 @@ La herramienta tijera sirve para recortar el gráfico en caso de querer conserva
 Permite abrir la lista de marcadores colocados en el gráfico y editarlos/eliminarlos.
 
 ### 6. Ajustes de Captura  ![image](https://github.com/user-attachments/assets/4a65be8d-e887-42f9-a6ee-0dd9f86ac84c)
-Permite configurar los parámetros relacionados a la caprura como la calibración. Debido a su importancia, se tratará en una sección dedicada.
+Permite configurar los parámetros relacionados a la captura como la calibración. Debido a su importancia, se tratará en una sección dedicada.
 
 ### 7. Configuración de Ejes  ![image](https://github.com/user-attachments/assets/96656b0b-ad9d-482e-bc01-cf4044c2b79f)
 Permite configurar si la escala en Y se configurará de manera automática, o bien, que escala se desea utilizar.  
