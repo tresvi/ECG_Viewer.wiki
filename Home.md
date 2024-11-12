@@ -50,6 +50,7 @@ De manera similar al zoom, podrá seleccionar un area sobre el gráfico, en ella
 
 ### Cursor
 Con la función de regla, también se activa la función de Cursor. Si en lugar de seleccionar un area con el mouse, simplemente se hace clic en un punto de la gráfica, dicho punto de marcará con una interseccion de líneas y el valor exacto de dicho punto (tiempo y amplitud) se mostrará en la barra de herramientas.  
+
 ![image](https://github.com/user-attachments/assets/131a1514-c0f1-4bbd-8ac8-7f68dbb0f37a)  
 
 ### 3. Configuración de grilla  ![image](https://github.com/user-attachments/assets/81e72c74-7296-485f-9dbe-b438ff619a40)
