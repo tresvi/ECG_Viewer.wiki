@@ -1,4 +1,3 @@
-# Herramientas de Importación y Exportación de datos  
 En la barra de herramientas se encuentra la sección de herramientas de Importación y exportación de datos.  
 
 ![image](https://github.com/user-attachments/assets/d52e4166-11ff-4610-9b74-a109bb3ee0cd)  
