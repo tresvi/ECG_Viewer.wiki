@@ -117,7 +117,8 @@ Permite visualizar el espectro de la señal, lo cual es de una gran utilidad par
 
 
 # Consola de Filtros Avanzados
-Como se mencionó en la sección [Filtros Avanzados](#Filtros Avanzados), la consola de filtros permite aplicar cualquier filtro que se necesite sobre la señal, permitiendo previsualizar sus resultados. El gran potencial de estos filtros radican en que se tratan de filtros digitales los cuales poseen una selectividad casi infinita, lo cual es imposible lograr con filtros analógicos (implementados a través del algoritmo de transformada rápida de Fourier).
+Como se mencionó en la sección [Filtros Avanzados](#Filtros Avanzados), la consola de filtros permite aplicar cualquier filtro que se necesite sobre la señal, permitiendo previsualizar sus resultados. El gran potencial de estos filtros radican en que se tratan de filtros digitales los cuales poseen una selectividad casi infinita, lo cual es imposible lograr con filtros analógicos (implementados a través del algoritmo de transformada rápida de Fourier).  
+
 ![image](https://github.com/user-attachments/assets/a17fc2c9-6916-4ebe-86d6-2570afe26595)  
 
 ## Estructura de la ventana
