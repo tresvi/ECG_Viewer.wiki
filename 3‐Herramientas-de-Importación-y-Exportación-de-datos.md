@@ -10,7 +10,7 @@ Permite importar datos desde archivos de Excel formato XLSX. Para que los archiv
 * En la 2da columna se deberán encontrar los valores del eje Y. No se requiere nada en particular sobre estos valores.
 A continuación se muestra un ejemplo.  
 ![image](https://github.com/user-attachments/assets/70e78bb9-0cd0-4d60-9787-7eca33d306e7)
-* Adicionalmente de forma opcional si se desea, se puede poner **solo en cada celda de la primera fila** un titulo en la primer fila de cada columna, como por ejemplo "Tiempo" y "Valores". El programa simplemente los ignorará y cargará el resto de los datos normalmente.
+* Adicionalmente de forma opcional si se desea, se puede poner **solo en cada celda de la primera fila** de cada columna, a modo de encabezado, como por ejemplo "Tiempo" y "Valores". El programa simplemente los ignorará y cargará el resto de los datos normalmente.
 Dicho archivo se interpretará como una señal capturada, lo cual después permitirá exportarla a Proteus para simularla, o bien a una tabla estilo C/C++ o assembler para sintetizarla.
 
 ## 2-Exportación a Excel formato XLSX  ![image](https://github.com/user-attachments/assets/be43a744-a37b-4d00-8f8d-65aed3acf82f)  
