@@ -15,4 +15,7 @@
   - ### [Termómetro con LM35](Ejemplo-2)
   - ### [Horno](Ejemplo-2)
   - ### [ECG de 1 Canal](Ejemplo-2)
-- ### [Ejemplos de Sintesis]()
+- ### [Ejemplos de Sintesis](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-S%C3%ADntesis)
+  - ### [Síntesis desde captura]()
+  - ### [Síntesis desde Excel]()
+  - ### [Síntesis desde Proteus]()
