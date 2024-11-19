@@ -7,7 +7,7 @@
 
 ***
 
-- ### [Ejemplos](https://github.com/tresvi/ECG_Viewer/wiki/4%E2%80%90Ejemplos)
+- ### [Ejemplos de Captura](https://github.com/tresvi/ECG_Viewer/wiki/4%E2%80%90Ejemplos)
   - ### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-Basico)
   - ### [Termómetro con PT100](Ejemplo-2)
   - ### [Transmisor 4-20mA](Ejemplo-2)
@@ -15,3 +15,4 @@
   - ### [Termómetro con LM35](Ejemplo-2)
   - ### [Horno](Ejemplo-2)
   - ### [ECG de 1 Canal](Ejemplo-2)
+- ### [Ejemplos de Sintesis]()
