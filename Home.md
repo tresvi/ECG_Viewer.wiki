@@ -6,7 +6,7 @@ ECG Viewer es un software de captura, manipulación, visualizacion, filtrado y s
 
 Requerimientos:
 * Windows 10 o Superior
-* .NET Framework 4.8
+* .NET Framework 4.8 [Descargar](https://go.microsoft.com/fwlink/?linkid=2088631)
 
 ![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16)  
 
