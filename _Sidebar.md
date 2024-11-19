@@ -5,7 +5,7 @@
 - ### [Consola de Filtros Avanzados](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
 - ### [Herramientas de Importación y Exportación de datos](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
 - ### [Ejemplos](https://github.com/tresvi/ECG_Viewer/wiki/4%E2%80%90Ejemplos)
-  - [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-Basico)
+  - ### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-Basico)
   - [Termómetro con PT100](Ejemplo-2)
   - [Transmisor 4-20mA](Ejemplo-2)
   - [Tacometro](Ejemplo-2)
