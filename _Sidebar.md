@@ -11,7 +11,7 @@
   - ### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-B%C3%A1sicos)
   - ### [Termómetro con PT100](Termómetro-con-PT100)
   - ### [Transmisor 4-20mA](https://github.com/tresvi/ECG_Viewer/wiki/Transmisor-4%E2%80%9020mA)
-  - ### [Tacometro](Ejemplo-2)
+  - ### [Tacometro](https://github.com/tresvi/ECG_Viewer/wiki/Tacometro)
   - ### [Termómetro con LM35](Ejemplo-2)
   - ### [Horno](Ejemplo-2)
   - ### [ECG de 1 Canal](Ejemplo-2)
