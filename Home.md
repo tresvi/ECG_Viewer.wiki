@@ -8,10 +8,12 @@ Requerimientos:
 * Windows 10 o Superior
 * .NET Framework 4.8 [Descargar](https://go.microsoft.com/fwlink/?linkid=2088631)
 
-| Capturas | Capturas |
-|-----------|-----------|
-|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16)  | ![image](https://github.com/user-attachments/assets/6bb8fc14-b1f2-45e6-8e10-477ef22e3a32) |
-|  ![image](https://github.com/user-attachments/assets/f4acece5-1879-44e0-88f0-2b64e7ffbab9)  |  ![image](https://github.com/user-attachments/assets/4c2d3115-53c7-4976-86f9-ad445e1fead6) |
+| Capturas  |
+|--------------------|
+|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) |
+|![image](https://github.com/user-attachments/assets/6bb8fc14-b1f2-45e6-8e10-477ef22e3a32) |
+|![image](https://github.com/user-attachments/assets/f4acece5-1879-44e0-88f0-2b64e7ffbab9) |
+|![image](https://github.com/user-attachments/assets/4c2d3115-53c7-4976-86f9-ad445e1fead6) |
 
 
 
