@@ -1,4 +1,4 @@
-# Signal Plotter
+# ECG Viewer
 
 ECG Viewer es un software libre de uso de captura, manipulación, visualizacion, filtrado y sintesis de señales inicialmente pensado para señales electrocardiográficas, pero posteriormente adaptado para aceptar todo tipo de señales, brindando herramientas para el desarrollo electrónico y la simulación en Proteus. El proyecto surge con la idea de extender las funcionalidades del Serial Plotter incorporado al IDE de ARDUINO. 
 
