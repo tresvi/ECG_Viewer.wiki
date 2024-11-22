@@ -8,7 +8,8 @@ En el siguiente ejemplo se realiza una lectura de un termómetro basado en un se
 |**Minimo**|  633         | 0         |
 |**Maximo**|  874         | 100       |
 
-Unidad eje Y: **ºC**
+Unidad eje Y: **ºC**  
+T.Muestreo[ms]: **100**
 
 ![image](https://github.com/user-attachments/assets/f7b6c420-6081-4252-8f23-a83300a482a6)
 
