@@ -10,7 +10,7 @@ Para controlar el modelo equivalente del transmisor, alvcanza con variar el pote
 
 ## Calibración y ajustes
 
-### Mili-Amperimetro
+### Mili-Amperimetro 4-20mA
 |          |  Valor bits |  Mapea con Valor   |
 |----------|-------------|-------------|
 |**Minimo**|  205         | 4         |
@@ -20,7 +20,7 @@ Unidad eje Y: **mA**
 T.Muestreo [ms]: **100**
 
 
-### Transmisor de temperatura 0-200ºC
+### Transmisor de temperatura 4-20mA -> 0-200ºC
 |          |  Valor bits |  Mapea con Valor   |
 |----------|-------------|-------------|
 |**Minimo**|  205         | 0         |
@@ -28,7 +28,7 @@ T.Muestreo [ms]: **100**
 
 Unidad eje Y: **ªC**  
 
-### Transmisor de PH 4-14
+### Transmisor de PH de 4-20mA -> 4-14
 |          |  Valor bits |  Mapea con Valor   |
 |----------|-------------|-------------|
 |**Minimo**|  205         | 4         |
@@ -36,7 +36,7 @@ Unidad eje Y: **ªC**
 
 Unidad eje Y: **PH**  
 
-### Transmisor de peso 0-500 Kg
+### Transmisor de peso 4-20A -> 0-500 Kg
 |          |  Valor bits |  Mapea con Valor   |
 |----------|-------------|-------------|
 |**Minimo**|  205         | 0         |
