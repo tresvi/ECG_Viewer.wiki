@@ -3,11 +3,11 @@ La captura se realizará desde el puerto serie. Los datos que se capturarán del
 ## Configuración del puerto
 Antes de realizar la captura, deberá configurarse el puerto serie desde donde se realizará la misma. Para ello, debajo a la izquierda, se observará la sección de configuración de puerto. En ella se podrá seleccionar cualquier puerto disponible en Windows, seleccionar la velocidad de transmisión y seleccionar el intervalo de muestreo con el cual se enviará la muestra. Este ultimo es sumamente importante, porque en base a este intervalo de muestreo, el sistema calculará los valores de tiempo mostrados en el eje X.  
 
-![image](https://github.com/user-attachments/assets/644a112c-60b3-483a-af2f-89eaa64f0fb6)  
-
+![image](https://github.com/user-attachments/assets/d08283cc-c22a-463c-a5c5-537e52fa6244)
 
 ## Ejemplo de código básico para Arduino
 Se muestra a continuación la forma básica de enviar datos al programa. Este ejemplo esta pensado para compilar en el IDE de Arduino, pero basicamente puede ser replicado en cualquier plataforma siempre y cuando se respete el formato de los datos: NroEntero, seguido de un salto de línea.
+Obserbar como el valor de la función delay() coincide con el valor configurado en el programa como T.Muestreo.
 
 ```cpp
 long valor=0;
