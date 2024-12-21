@@ -5,6 +5,26 @@ Antes de realizar la captura, deberá configurarse el puerto serie desde donde s
 
 ![image](https://github.com/user-attachments/assets/644a112c-60b3-483a-af2f-89eaa64f0fb6)  
 
+
+## Ejemplo de código básico para Arduino
+Se muestra a continuación la forma básica de enviar datos al programa. Este ejemplo esta pensado para compilar en el IDE de Arduino, pero basicamente puede ser replicado en cualquier plataforma siempre y cuando se respete el formato de los datos: NroEntero, seguido de un salto de línea.
+
+```cpp
+long valor=0;
+
+void setup() {
+    Serial.begin(115200);
+}
+
+void loop() {
+ valor = analogRead(A0);
+ 
+  //Imprimimos por el monitor serie
+  Serial.println(valor);
+  delay(100);
+}
+```
+
 ## Inicio de captura
 Para iniciar la lectura, presionar el boton "Iniciar Lectura". En ese momento, se borrará cualquier grafico presente en la grafica, y se comenzará a registrar los valores leidos por el puerto, utilizando la escala de eje Y que se haya elegido. Se recomienda utilizar al menos el principio, la escala automatica.
 La visualizacion durante la captura solo mostrará un numero fijo maximo de muestras en pantalla (4000 por default), que iran avanzando conforme avance la captura. Durante la captura también podrá colocar marcadores (click derecho sobre el punto de interes) e ir guardando la captura si asi lo desea.
