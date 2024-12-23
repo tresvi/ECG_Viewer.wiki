@@ -24,7 +24,8 @@ void loop() {
   delay(100);
 }
 ```
-Para visualizar el valor enviado, abrir el menú de ajustes de captura 
+Para visualizar el valor enviado, abrir el menú de ajustes de captura  
+
 ![image](https://github.com/user-attachments/assets/4f69051a-d7ba-46e6-95ba-c6933a456a9b) 
 
 Y asegurarse que la opción **"Usar valores en crudo recibidos por el puerto"** se encuentre activada  
