@@ -24,6 +24,12 @@ void loop() {
   delay(100);
 }
 ```
+Para visualizar el valor enviado, abrir el menú de ajustes de captura 
+![image](https://github.com/user-attachments/assets/4f69051a-d7ba-46e6-95ba-c6933a456a9b) 
+
+Y asegurarse que la opción **"Usar valores en crudo recibidos por el puerto"** se encuentre activada  
+ 
+![image](https://github.com/user-attachments/assets/4e845791-7860-48c7-aed2-5c4c200ffeac)
 
 ## Inicio de captura
 Para iniciar la lectura, presionar el boton "Iniciar Lectura". En ese momento, se borrará cualquier grafico presente en la grafica, y se comenzará a registrar los valores leidos por el puerto, utilizando la escala de eje Y que se haya elegido. Se recomienda utilizar al menos el principio, la escala automatica.
