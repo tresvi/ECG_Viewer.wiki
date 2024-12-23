@@ -60,16 +60,25 @@ La visualizacion durante la captura solo mostrará un numero fijo maximo de mues
 ## Fin de captura
 Para finalizar la captura, presionar el botón "Finalizar Lectura".
 
-
-
-## Indice
-
-* [1-Funcionalidades Básicas](https://github.com/tresvi/ECG_Viewer/wiki/1%E2%80%90Funcionalidades-B%C3%A1sicas)
-* [2-Consola de Filtros Avanzados](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
-* [3-Herramientas de Importación y Exportación de datos](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
-* [4-Ejemplos](https://github.com/tresvi/ECG_Viewer/wiki/4%E2%80%90Ejemplos)
-> 1. 
-
-
  
+# Índice de la Wiki
 
+- ### [Home](https://github.com/tresvi/ECG_Viewer/wiki)
+- ### [Herramientas Básicas](https://github.com/tresvi/ECG_Viewer/wiki/Herramientas-Basicas)
+- ### [Consola de Filtros Avanzados](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
+- ### [Herramientas de Importación y Exportación de datos](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
+
+***
+
+- ### [Ejemplos de Captura](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-captura)
+  - ### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-B%C3%A1sicos)
+  - ### [Termómetro con PT100](Termómetro-con-PT100)
+  - ### [Transmisor 4-20mA](https://github.com/tresvi/ECG_Viewer/wiki/Transmisor-4%E2%80%9020mA)
+  - ### [Tacómetro](https://github.com/tresvi/ECG_Viewer/wiki/Tac%C3%B3metro)
+  - ### [Termómetro con LM35](https://github.com/tresvi/ECG_Viewer/wiki/Term%C3%B3metro-con-LM35)
+  - ### [Horno](https://github.com/tresvi/ECG_Viewer/wiki/Horno)
+  - ### [ECG de 1 Canal](https://github.com/tresvi/ECG_Viewer/wiki/ECG-de-1-Canal)
+- ### [Ejemplos de Síntesis](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-S%C3%ADntesis)
+  - ### [Síntesis desde captura]()
+  - ### [Síntesis desde Excel]()
+  - ### [Síntesis desde Proteus]()
