@@ -1,8 +1,7 @@
 # Descripción
-
-
-
 En el siguiente ejemplo se partirá desde la captura de la señal trabajada en el ejemplo del ECG para generar un sintetizador de señal ECG de calidad profesional con posibilidad de variar la frecuencia cardíaca. Se utilizará la plataforma Arduino, **pero puede utilizarse cualquier tipo de Microcontrolador que se pueda programar en C o C++, como PICs, ESP32, etc.**  
+**El circuito completo con la simulacion
+
 
 # Procedimiento 
 ## Paso 1. Elegir la señal
@@ -11,7 +10,6 @@ Se deberá abrir el archivo .csv capturado que se desee sintetizar, o bien algun
 * Hard\7-ECG_Basico\ECG_20_Seg_NO_FILTRADO.txt
 
 ![image](https://github.com/user-attachments/assets/1093769d-caba-412f-9ebf-6c7b5da30558)
-
 
 ## Paso 2. Exportar la señal a una tabla del tipo C/C++
 En este caso se usará ECG_20_Seg_FILTRADO.txt, el cual posee contine una señal correctamente capturada de ECG real de un paciente sano.
@@ -118,15 +116,9 @@ int LeerPotenciometro(){
 }
 ```
 
-### Calibración y ajustes
-|          |  Valor bits |  Mapea con Valor   |
-|----------|-------------|-------------|
-|**Minimo**|  633         | 0         |
-|**Maximo**|  874         | 100       |
+## Paso 4. Circuito en Proteus
+![image](https://github.com/user-attachments/assets/f129078c-16ff-4297-be4d-916d5e9c740c)
 
-Unidad eje Y: **ºC**  
-T.Muestreo[ms]: **100**
+Una vez cargado el programa, comenzar la simulación. Para generar la señal de salida, debe estar cerrado el switch **SET/RUN**. Con el potenciometro **FRECUENCIA_CARDIACA** se podrá variar la frecuencia del ECG previamente abriendo el switch **SET/RUN** para ver la variación (cerrarlo nuevamente para generar la señal). Con el potenciometro en el medio, se logrará una frecuencia idéntica a la de la señal capturada, pero desplazandose hacia los limites, se podrá generar aumentos y disminuciones, simulando un ECG con bradicardia y taquicardia.
 
-![image](https://github.com/user-attachments/assets/f7b6c420-6081-4252-8f23-a83300a482a6)
-
-![image](https://github.com/user-attachments/assets/f453b07c-8754-4991-bee6-d2d23ee66175)
+# Resultados
