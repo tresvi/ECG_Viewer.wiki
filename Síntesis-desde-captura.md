@@ -17,7 +17,7 @@ Una vez abierto dirigirse a la opcion **"Exportar a tabla lenguaje C"** y export
 **Atencion:** El ejemplo que muestra el programa en la pantalla de exportación, es para escalados de 8 bits de tablas que entren en RAM del dispositivo (menos de 2KB). El procedimiento que se realiza a continuacion, es para resoluciones mayores (hasta 16 bits) y de tablas grandes que entren en la memoria de programa del dispositivo (32 KB en este caso, es decir como máximo 16.000 muestras de 10 bits).  
 Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.
 
-![image](https://github.com/user-attachments/assets/7247e861-b435-4d4c-8f56-458e484d4e6f)
+![image](https://github.com/user-attachments/assets/baefc8c0-4581-4469-b415-51cedcd86f7f)
 
 **Atencion:** Al exportarse la señal, no importa la calibración ni el periodo de muestreo ya que el programa re-escalar buscará una amplitud perfecta para aprovechar al maximo toda la resolución pedida, conservando toda la claidad de la señal original.
 
