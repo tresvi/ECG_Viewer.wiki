@@ -4,7 +4,7 @@ En el ejemplo actual,  se muestran varias formas de ajustarlo para poder prepara
 El circuito del ejemplo puede encontrarse dentro de la carpeta de ejemplos descomprimida en  Hard\3-Transmisor_4_20mA\Transmisor_4_20mA.pdsprj
 
 # Operación
-Para controlar el modelo equivalente del transmisor, alvcanza con variar el potenciometro RV1 que controla una fuente de corriente. En la parte mas baja de su escala, generará 4mA, mientras que en la mas alta, generará 20mA. Dicha corriente al pasar por la resistencia de 250 Ohms, causará una caida de entre 1 y 5 Volts como máximo.  
+Para controlar el modelo equivalente del transmisor, alcanza con variar el potenciometro RV1 que controla una fuente de corriente. En la parte mas baja de su escala, generará 4mA, mientras que en la mas alta, generará 20mA. Dicha corriente al pasar por la resistencia de 250 Ohms, causará una caida de entre 1 y 5 Volts como máximo.  
 
 ![image](https://github.com/user-attachments/assets/687d9fbc-16a3-4799-a1d3-c9b8f716c627)
 
