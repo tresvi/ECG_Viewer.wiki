@@ -122,3 +122,20 @@ int LeerPotenciometro(){
 Una vez cargado el programa, comenzar la simulación. Para generar la señal de salida, debe estar cerrado el switch **SET/RUN**. Con el potenciometro **FRECUENCIA_CARDIACA** se podrá variar la frecuencia del ECG previamente abriendo el switch **SET/RUN** para ver la variación (cerrarlo nuevamente para generar la señal). Con el potenciometro en el medio, se logrará una frecuencia idéntica a la de la señal capturada, pero desplazandose hacia los limites, se podrá generar aumentos y disminuciones, simulando un ECG con bradicardia y taquicardia.
 
 # Resultados
+
+En el osciloscopio de proteus pueden verse 3 señales:
+* Canal A (amarillo): Señal ECG Original, la cual fue capturada para luego ser sintetizada
+* Canal B (azul): Señal sintetizada en PWM y filtrada. 
+* Canal c (bordó): Señal a la salida del dispoisitivo, luego de pasar por el atenuador/amplificador de salida.  
+
+Comparando visualmente puede verse la perfecta similitud de la señal filtrada y su gran calidad.
+![image](https://github.com/user-attachments/assets/bd79cac8-ef75-4bc5-af0d-9b38c50f2bff)
+
+## Simulando Taquicardia
+
+Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podemos ver la simulación de una taquicardia con un notable aumento en la frecuencia de la señal sintetizada.
+
+
+## Simulando Bradicardia
+Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.
+![image](https://github.com/user-attachments/assets/15360218-aad0-4083-a7d1-768c619160c6)
