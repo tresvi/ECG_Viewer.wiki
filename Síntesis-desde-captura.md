@@ -129,7 +129,7 @@ En el osciloscopio de proteus pueden verse 3 señales:
 * Canal c (bordó): Señal a la salida del dispoisitivo, luego de pasar por el atenuador/amplificador de salida.  
 
 Comparando visualmente puede verse la perfecta similitud de la señal filtrada y su gran calidad.
-![image](https://github.com/user-attachments/assets/bd79cac8-ef75-4bc5-af0d-9b38c50f2bff)
+![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e)
 
 ## Simulando Taquicardia
 
