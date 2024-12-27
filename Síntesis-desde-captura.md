@@ -133,9 +133,12 @@ Comparando visualmente puede verse la perfecta similitud de la señal filtrada y
 
 ## Simulando Taquicardia
 
-Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podemos ver la simulación de una taquicardia con un notable aumento en la frecuencia de la señal sintetizada.
+Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podemos ver la simulación de una taquicardia con un notable aumento en la frecuencia de la señal sintetizada.  
+
+![image](https://github.com/user-attachments/assets/0e5a9121-06c7-463d-9e1e-70ad3aaf5483)
 
 
 ## Simulando Bradicardia
-Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.
+Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.  
+
 ![image](https://github.com/user-attachments/assets/15360218-aad0-4083-a7d1-768c619160c6)
