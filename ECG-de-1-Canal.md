@@ -20,9 +20,17 @@ Canal C: Señal amplificada y acondicionada a los niveles que el ADC requiere.
 
 
 ## Calibración y ajustes
-Calibración: **Usar valores en crudo recibidos por el puerto**  
+|          |  Valor bits |  Mapea con Valor   |
+|----------|-------------|-------------|
+|**Minimo**|  51         | -3.000      |
+|**Maximo**|  969        | 3.000       |  
+
 Unidad eje Y: **mV**  
-T.Muestreo[ms]: 2.0
+T.Muestreo [ms]: **2.0**
+
+**NOTA:** Los valores de calibración pueden fueron determinados en base al circuito simulado. Al armar el circuito físicamente, los mismos pueden requerir ajuste según lo explicado en la sección de Calibración del Programa.
 
 ## Señal capturada
 ![image](https://github.com/user-attachments/assets/d7e6d785-6727-43c8-9911-a54eef1c0553)
+
+En caso de armar el prototipo con componentes, tener en cuenta utilizar los filtros del programa para mejorar la calidad de la señal.
