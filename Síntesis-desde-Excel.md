@@ -14,7 +14,7 @@ Se adjunta un ejemplo del mismo en la carpeta de ejemplos: **Hard\10-Sintesis_De
 
 ## Paso 2. Abrir el archivo xlsx y exportarlo a tabla C++
 Desde el programa ECG Viewer, utilizar la función de importar desde XLSX para abrir el archivo creado en el paso anterior.
-Una vez abierto dirigirse a la opcion **"Exportar a tabla lenguaje C"** y exportar la tabla a un archivo con los parametros por default (estilo C/C++, salto de linea c/10 valores y escalar para 10 bits), y exportar los datos.
+Una vez abierto dirigirse a la opcion **"Exportar a tabla lenguaje de Prog."** y exportar la tabla a un archivo con los parametros por default (estilo C/C++, salto de linea c/10 valores y escalar para 10 bits), y exportar los datos.
 Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.
 
 ![image](https://github.com/user-attachments/assets/e66f9eba-7e6d-4e8b-a5ea-56f230ea6ac9)
