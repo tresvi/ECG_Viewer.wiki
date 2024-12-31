@@ -7,7 +7,7 @@ Inicialmente diseñado para señales electrocardiográficas, el mismo fue evoluc
 * **Captura.** Permite capturar a través del puerto serie (físico o virtualizado) datos enviados para ser graficados en tiempo real.
 * **Visualización y Edición.** Permite manipular, editar y realizar métricas e inspección de las señales capturadas.
 * **Filtrado.** Mediante algoritmos de filtrado digital permite mejorar las señales por software, evitando tener que realizar filtrado por hardware, lo que complica los circuitos e introduce distorsiones a la señal.
-* **Síntesis.** Consta de un grupo de herramientas que facilita de sobremanera y asiste la creación de hardware de generacion de señales de baja frecuencia capturadas o creadas en herramientas como **Notepad** o **Microsoft Excel**.
+* **Síntesis de señales.** Posee herramientas que facilitan de sobremanera y asisten en la creación de hardware de generacion de señales de baja frecuencia, ya sean capturadas o creadas en herramientas como **Notepad** o **Microsoft Excel**. Pensado para cualquier arquitectura que posea compilador **C o C++** (ATMEGA, ESP32, PIC, etc).
 
 
 **[Descargar la ultima versión](https://github.com/tresvi/ECG_Viewer/releases )**  
