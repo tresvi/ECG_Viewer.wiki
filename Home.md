@@ -5,10 +5,9 @@ Inicialmente diseñado para señales electrocardiográficas, el mismo fue evoluc
 
 ## Funcionalidades:
 * **Captura.** Permite capturar a través del puerto serie (físico o virtualizado) datos enviados para ser graficados en tiempo real.
-* **Visualización.** Posee diferentes herramientas gráficas para realizar métricas e inspección de las señales.
-* **Edición.** Permite modificar y adaptar las señales capturadas.
-* **Filtrado.** Mediante algoritmos de filtrado digital, permite mejorar las señales por soft, evitando complejidades y distorciones que podrían aparecer al realizar filtrado por hardware.
-* **Síntesis.** Consta de un grupo de herramientas que facilita de sobremanera y asiste la creación de hardware de generacion de señales capturadas o creadas.
+* **Visualización y Edición.** Permite manipular, editar y realizar métricas e inspección de las señales capturadas.
+* **Filtrado.** Mediante algoritmos de filtrado digital permite mejorar las señales por software, evitando tener que realizar filtrado por hardware, lo que complica los circuitos e introduce distorsiones a la señal.
+* **Síntesis.** Consta de un grupo de herramientas que facilita de sobremanera y asiste la creación de hardware de generacion de señales de baja frecuencia capturadas o creadas en herramientas como **Notepad** o **Microsoft Excel**.
 
 
 **[Descargar la ultima versión](https://github.com/tresvi/ECG_Viewer/releases )**  
@@ -20,7 +19,7 @@ Requerimientos:
 | Capturas  | Capturas |
 |----------|----------|
 |![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) | ![image](https://github.com/user-attachments/assets/b88d274b-1a6a-4344-96af-301c83bb0863) |
-|![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e) | ![image](https://github.com/user-attachments/assets/4c2d3115-53c7-4976-86f9-ad445e1fead6) |
+|![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e) | ![image](https://github.com/user-attachments/assets/9fd0a26f-5554-44af-86aa-6d243ea98643) |
 
 
 ***
