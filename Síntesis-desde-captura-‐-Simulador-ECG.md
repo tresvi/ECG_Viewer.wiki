@@ -3,7 +3,7 @@ En el siguiente ejemplo se partirá desde la captura de la señal trabajada en e
 **El circuito completo con la simulacion
 
 # Procedimiento
-## Paso 1. Elegir la señal
+## Paso 1. Elegir la señal a sintetizar.
 Se deberá abrir el archivo .csv capturado que se desee sintetizar, o bien alguno de los ejemplos en la carpeta:
 * Hard\7-ECG_Basico\ECG_20_Seg_FILTRADO.txt
 * Hard\7-ECG_Basico\ECG_20_Seg_NO_FILTRADO.txt  
