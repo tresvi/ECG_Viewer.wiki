@@ -1,7 +1,15 @@
 # ECG Viewer
 
-ECG Viewer es un software libre de uso de **captura**, **visualizacion**, **edición**, **filtrado** y **sintesis** de señales, puede ser utilizado de manera directa como una alternativa mejorada del [Arduino Serial Plotter](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-serial-plotter/) incluido en el Arduino IDE.  
+ECG Viewer es un software libre para **captura y procesamiento** de señales, puede ser utilizado de manera directa como una alternativa mejorada del [Arduino Serial Plotter](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-serial-plotter/) incluido en el Arduino IDE.  
 Inicialmente diseñado para señales electrocardiográficas, el mismo fue evolucionando para aceptar todo tipo de señales, brindando así herramientas para el desarrollo electrónico y la simulación en Proteus.
+
+## Funcionalidades:
+* **Captura.** Permite capturar a través del puerto serie (físico o virtualizado) datos enviados para ser graficados en tiempo real.
+* **Visualización.** Posee diferentes herramientas gráficas para realizar métricas e inspección de las señales.
+* **Edición.** Permite modificar y adaptar las señales capturadas.
+* **Filtrado.** Mediante algoritmos de filtrado digital, permite mejorar las señales por soft, evitando complejidades y distorciones que podrían aparecer al realizar filtrado por hardware.
+* **Síntesis.** Consta de un grupo de herramientas que facilita de sobremanera y asiste la creación de hardware de generacion de señales capturadas o creadas.
+
 
 **[Descargar la ultima versión](https://github.com/tresvi/ECG_Viewer/releases )**  
 
@@ -19,7 +27,7 @@ Requerimientos:
 
 
 # Uso básico
-La captura se realizará desde el puerto serie. Los datos para capturar en el puerto deberán ser enviados como numeros enteros con un salto de linea despues del mismo (en arduino con Serial.println(valorEntero)) el valor no necesita tener ningun formato especial.
+La captura se realizará desde el puerto serie. Los datos para capturar en el puerto deberán ser enviados como números enteros con un salto de linea despues del mismo (en arduino con Serial.println(valorEntero)) el valor no necesita tener ningun formato especial.
 ## Configuración del puerto
 Antes de realizar la captura, deberá configurarse el puerto serie desde donde se realizará la misma. Para ello, debajo a la izquierda, se observará la sección de configuración de puerto. En ella se podrá seleccionar cualquier puerto disponible en Windows, seleccionar la velocidad de transmisión y seleccionar el intervalo de muestreo con el cual se enviará la muestra. Este ultimo es sumamente importante, porque en base a este intervalo de muestreo, el sistema calculará los valores de tiempo mostrados en el eje X.  
 
