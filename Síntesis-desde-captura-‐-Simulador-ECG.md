@@ -30,7 +30,8 @@ const unsigned short tabla[10000] PROGMEM = {119 ,119 ,114 ,114 ,114 ,114 ,114 ,
   ...
 ```
 
-Esta directiva en los vectores, hace que dicho vector se almacene en memoria flash de programa, dado que de manera contraria, tal cantidad de datos no podria almacenarse en RAM. Por esto, cuando haga falta acceder a dicho contenido del vector, se hará por medio de la función **pgm_read_word(&tabla[i]);**
+Esta directiva en los vectores hace que dicho vector se almacene en memoria flash de programa, dado que de manera contraria tal cantidad de datos no podria almacenarse en RAM. Por esto, cuando haga falta acceder a dicho contenido del vector, se hará por medio de la función **pgm_read_word(&tabla[i]);**  
+**NOTA:**Este procedimiento es válido tanto como para **Arduino** como para microcontroladores de la familia **ESP32**. En caso de utilizar la familia **PIC**, la operación es mucho mas simple, no es necesario agregar nada (con la directiva const al comienzo de la declaracion del vector alcanza) y el acceso al dato se hace de manera directa, por ejemplo: _unsigned int valor = tabla[i];_ 
 
 A continuación del vector tabla pegado, colocar el resto del código fuente  
 
