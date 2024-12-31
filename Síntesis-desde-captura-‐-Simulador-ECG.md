@@ -20,7 +20,7 @@ Al exportar, el programa mostrará una ventana indicando que el proceso finaliz�
 **Atención**: Al exportarse la señal, no importa la calibración ni el periodo de muestreo ya que el programa re-escalar buscará una amplitud perfecta para aprovechar al maximo toda la resolución pedida, conservando toda la claidad de la señal original.
 
 ## Paso 3. Crear el programa.
-Crear el programa para el proyecto en el IDE de Arduino (o el que corresponda). Tomar el archivo generado en el paso anterior, copiar la tabla y pegarla al comienzo del mismo, en algunos compiladores C, podria ser necesario pegarla despues de las instrucciones #include<>, en el IDE de Arduino no es necesario.
+Crear el programa para el proyecto en el IDE de Arduino (o el que corresponda). Tomar el archivo generado en el paso anterior, copiar la tabla y pegarla al comienzo del mismo (esto es solo por comodidad, en gral como buena práctica se prefiere declararlo despues de los #include).  
 Luego en la primer línea de la tabla pegada, a continuacion de la declaracion del tamaño que va entre corchetes, agregarle la palabra **PROGMEM**, si esta no la tiene, como se ve a continuación
 
 ```cpp
@@ -31,7 +31,8 @@ const unsigned short tabla[10000] PROGMEM = {119 ,119 ,114 ,114 ,114 ,114 ,114 ,
 ```
 
 Esta directiva en los vectores hace que dicho vector se almacene en memoria flash de programa, dado que de manera contraria tal cantidad de datos no podria almacenarse en RAM. Por esto, cuando haga falta acceder a dicho contenido del vector, se hará por medio de la función **pgm_read_word(&tabla[i]);**  
-**NOTA:**Este procedimiento es válido tanto como para **Arduino** como para microcontroladores de la familia **ESP32**. En caso de utilizar la familia **PIC**, la operación es mucho mas simple, no es necesario agregar nada (con la directiva const al comienzo de la declaracion del vector alcanza) y el acceso al dato se hace de manera directa, por ejemplo: _unsigned int valor = tabla[i];_ 
+  
+**NOTA MICROS PIC y ESP32**:El procedimiento descrito además de ser válido para **Arduino**, sirve para microcontroladores de la flia. **ESP32**. En caso de utilizar la familia **PIC**, la operación es mucho mas simple, no es necesario agregar nada (con la directiva const al comienzo de la declaracion del vector alcanza) y el acceso al dato se hace de manera directa, por ejemplo: _unsigned int valor = tabla[i];_ 
 
 A continuación del vector tabla pegado, colocar el resto del código fuente  
 
