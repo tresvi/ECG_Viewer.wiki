@@ -11,8 +11,8 @@ Requerimientos:
 
 | Capturas  | Capturas |
 |----------|----------|
-|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) |![image](https://github.com/user-attachments/assets/6bb8fc14-b1f2-45e6-8e10-477ef22e3a32) |
-|![image](https://github.com/user-attachments/assets/f4acece5-1879-44e0-88f0-2b64e7ffbab9) |![image](https://github.com/user-attachments/assets/4c2d3115-53c7-4976-86f9-ad445e1fead6) |
+|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) | ![image](https://github.com/user-attachments/assets/b88d274b-1a6a-4344-96af-301c83bb0863) |
+|![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e) | ![image](https://github.com/user-attachments/assets/4c2d3115-53c7-4976-86f9-ad445e1fead6) |
 
 
 ***
