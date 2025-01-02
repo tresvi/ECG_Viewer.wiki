@@ -1,7 +1,7 @@
 # ECG Viewer
 
 ECG Viewer es un software libre para **captura y procesamiento** de señales, puede ser utilizado de manera directa como una alternativa mejorada del [Arduino Serial Plotter](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-serial-plotter/) incluido en el Arduino IDE.  
-Inicialmente diseñado para señales electrocardiográficas, el mismo fue evolucionando para aceptar todo tipo de señales, brindando así herramientas para el desarrollo electrónico y la simulación en Proteus.
+Inicialmente diseñado para señales **electrocardiográficas y biomédicas**, el proyecto fue evolucionando para aceptar todo tipo de señales, brindando así herramientas para el desarrollo electrónico y la simulación en Proteus.
 
 ## Funcionalidades:
 * **Captura.** Permite capturar a través del puerto serie (físico o virtualizado) datos enviados para ser graficados en tiempo real.
