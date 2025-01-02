@@ -7,49 +7,40 @@ En el siguiente ejemplo se partirá desde una señal inventada en un archivo de 
 ## Paso 1. Crear la señal deseada
 Abrir el programa Microsoft Excel, crear una tabla donde **en la primer columna esten los datos de tiempo, y en la segunda los datos del valor de la señal**. Por consistenacia de la información, los intervalos de tiempo entre fila y fila, deberían ser identicos. En caso de no serlos, el programa adoptará como intervalo de tiempo la diferencia de tiempo entre la primera y segunda muestra.  
 Se adjunta un ejemplo del mismo en la carpeta de ejemplos: **Hard\10-Sintesis_Desde_Excel\Senal Inventada.xlsx**   
-Cabe destacar que no importa el valor numérico que se utiliza, solo la proporcion y la forma de la señal, ya que luego el programa ECG Viewer lo reescalará para hacer una aprovechamiento óptimo de la resolucion
+Cabe destacar que no importa el valor numérico que se utiliza, solo la proporcion y la forma de la señal, ya que luego el programa ECG Viewer lo reescalará para hacer una aprovechamiento óptimo de la resolucion. Dicho esto, **solo hay que concentrarse en lograr la forma de onda deseada**.  
 
 ![image](https://github.com/user-attachments/assets/354662b7-6967-4be5-92e6-197b1e8904bb)
 
 ## Paso 2 (Opcional) Graficarla para verificar su aspecto
-Graficar la señal para ver su forma, suele ser de suma importancia, por lo cual se recomienda hacerlo para hacer ajustes en los datos en caso de ser requerido. Dicho esto, **solo hay que concentrarse en lograr la forma de onda deseada**.  
-Guardar el archivo.
+Graficar la señal para ver su forma, suele ser de suma importancia, por lo cual se recomienda hacerlo para hacer ajustes en los datos en caso de ser requerido.  
+En la imagen se muestra una forma sencilla de insertar un gráfico, usando el boton "Graficos recomendados" y luego la opcion "Dispersión con lineas rectas y marcadores". **Se recuerda que esto no es necesario para el proceso de sintesis, solo es para poder verificar la forma de onda**.  
+**No olvidar guardar el archivo y luego cerrarlo, ya que el Excel no permite que dos aplicaciones abran el mismo archivo**
 
-![image](https://github.com/user-attachments/assets/51c6d0c5-ccf2-4b1b-9d84-abc0f2994896)
+![image](https://github.com/user-attachments/assets/c1e67901-0603-4581-a3de-c6122c2ea7d2)
 
 ## Paso 3. Abrir el archivo xlsx y exportarlo a tabla C++
-Desde el programa ECG Viewer, utilizar la función de importar desde XLSX para abrir el archivo creado en el paso anterior.
+Desde el programa ECG Viewer y utilizar la función de importar desde XLSX para abrir el archivo creado en el paso anterior. Deberá ver claramente la forma de onda creada en Excel.  
+
+![image](https://github.com/user-attachments/assets/c100b735-a6c4-43da-836c-f8ca543068b1)  
+
 Una vez abierto dirigirse a la opcion **"Exportar a tabla lenguaje de Prog."** y exportar la tabla a un archivo con los parametros por default (estilo C/C++, salto de linea c/10 valores y escalar para 10 bits), y exportar los datos.
-Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.
+Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.  
 
-![image](https://github.com/user-attachments/assets/e66f9eba-7e6d-4e8b-a5ea-56f230ea6ac9)
-
-**Atencion:** Al exportarse la señal, no importa la calibración ni el periodo de muestreo ya que el programa re-escalar buscará una amplitud perfecta para aprovechar al maximo toda la resolución pedida, conservando toda la claridad de la señal original.
+![image](https://github.com/user-attachments/assets/4c83adf9-6afd-4d74-92c5-5c9a7a2b5826)
 
 ## Paso 4. Crear el programa.
-Crear el programa para el proyecto en el IDE de Arduino (o el que corresponda). Tomar el archivo generado en el paso anterior, abrirlo, copiar la tabla y pegarla al comienzo del mismo.
-Para este ejemplo se utilizó una tabla muy pequeña (32 valores), lo cual es lo mas comun en las tablas de señales "generadas a mano", pero en caso de que la misma posea alguna de las siguientes caracteristicas:
-* Escalada a 8 bits y con un nro. de filas cercano a la memoria RAM del dispositivo (un 80% de la RAM o mas)
-* Escalada a 10 bits y con un nro. de filas cercano a la mitad de la memoria RAM (un 40% de la RAM o mas)
-Se deberá usar la directiva PROGMEM y leer con la función _**pgm_read_byte()**_ en el primer caso y _**pgm_read_word()**_ en el segundo. Ver ejemplo de [Sintesis desde captura - Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)  
+Crear el programa para el proyecto en el IDE de Arduino (o el que corresponda). Tomar el archivo generado en el paso anterior, abrirlo, copiar la tabla y pegarla al comienzo del mismo, y luego copiar y pegar el codigo que sugirió la pantalla de exportación de Arduino.
+Para este ejemplo se utilizó una tabla muy pequeña (32 valores), lo cual es lo mas comun en las tablas de señales "generadas a mano", ir a la ultima sección de tablas muy grandes.
 
 
 ```cpp
-const unsigned char tabla[32] PROGMEM = {0 ,85 ,170 ,255 ,0 ,85 ,170 ,255 ,0 ,8 ,17 ,20 ,21 ,21 ,21 ,20 ,17 ,8 ,255 ,255
-	 ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,0 ,0 ,0 ,0
+
+// Tabla de valores exportada desde Excel
+const unsigned char tabla[32] = {0 ,85 ,170 ,255 ,0 ,85 ,170 ,255 ,0 ,8
+   ,17 ,20 ,21 ,21 ,21 ,20 ,17 ,8 ,255 ,255
+   ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,0 ,0
+   ,0 ,0
 };
-```
-
-Esta directiva en los vectores, hace que dicho vector se almacene en memoria flash de programa, dado que de manera contraria, tal cantidad de datos no podria almacenarse en RAM. Por esto, cuando haga falta acceder a dicho contenido del vector, se hará por medio de la función **pgm_read_word(&tabla[i]);**
-
-A continuación del vector tabla pegado, colocar el resto del código fuente  
-
-```cpp
-const unsigned char tabla[32] PROGMEM = {0 ,85 ,170 ,255 ,0 ,85 ,170 ,255 ,0 ,8 ,17 ,20 ,21 ,21 ,21 ,20 ,17 ,8 ,255 ,255
-	 ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,255 ,0 ,0 ,0 ,0
-};
-
-#include <avr/pgmspace.h>
 
 const int pwmPin = 9;
 
@@ -69,7 +60,6 @@ void loop() {
     delayMicroseconds(10000);
   }
 }
-
 ```
 
 ## Paso 4. Circuito en Proteus
@@ -99,3 +89,9 @@ Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podem
 Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.  
 
 ![image](https://github.com/user-attachments/assets/15360218-aad0-4083-a7d1-768c619160c6)
+
+
+pero en caso de que la misma posea alguna de las siguientes caracteristicas:
+* Escalada a 8 bits y con un nro. de filas cercano a la memoria RAM del dispositivo (un 80% de la RAM o mas)
+* Escalada a 10 bits y con un nro. de filas cercano a la mitad de la memoria RAM (un 40% de la RAM o mas)
+Se deberá usar la directiva PROGMEM y leer con la función _**pgm_read_byte()**_ en el primer caso y _**pgm_read_word()**_ en el segundo. Ver ejemplo de [Sintesis desde captura - Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)  
