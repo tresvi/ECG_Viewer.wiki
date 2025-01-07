@@ -1,5 +1,6 @@
 # Descripción
 En el siguiente ejemplo se partirá desde una señal inventada en un archivo de excel a gusto del usuario, y finalmente se construirá un dispositivo para generar la misma. Se utilizará la plataforma Arduino, **pero puede utilizarse cualquier tipo de Microcontrolador que se pueda programar en C o C++, como PICs, ESP32, etc.**  
+El archivo de proteus y el correspondiente programa del ejemplo se encuentra en la carpeta **Hard\10-Sintesis_Desde_Excel\Sintesis_Desde_Excel.pdsprj**
 
 
 # Procedimiento 
