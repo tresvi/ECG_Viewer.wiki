@@ -1,6 +1,6 @@
 # Descripción
 En el siguiente ejemplo se partirá desde la captura de la señal trabajada en el ejemplo del ECG para generar un sintetizador de señal ECG de calidad profesional con posibilidad de variar la frecuencia cardíaca. Se utilizará la plataforma Arduino, **pero puede utilizarse cualquier tipo de Microcontrolador que se pueda programar en C o C++, como PICs, ESP32, etc.**
-**El circuito completo con la simulacion
+El circuito completo del circuito y la simulación de proteus y el correspondiente programa del ejemplo se encuentra en la carpeta **Hard\8-Sintesis_ECG\Simulador_ECG.pdsprj**
 
 # Procedimiento
 ## Paso 1. Elegir la señal a sintetizar.
