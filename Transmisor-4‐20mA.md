@@ -1,7 +1,7 @@
 # Descripción
 Este ejemplo muestra la implementación de la lectura de un transmisor 4-20mA (reemplazado por su modelo equivalente). Los transmisores de 4-20mA son ampliamente utilizados para transmitir señales analógicas sensibles al ruido eléctrico o bien a la impedancia de los cables de transmisión. En la industria los usos mas comunes son para transmitir variables como temperatura, PH, peso, humedad y presión.
 En el ejemplo actual,  se muestran varias formas de ajustarlo para poder prepararlo para la señal deseada.  
-El circuito del ejemplo puede encontrarse dentro de la carpeta de ejemplos descomprimida en  Hard\3-Transmisor_4_20mA\Transmisor_4_20mA.pdsprj
+El circuito del ejemplo puede encontrarse dentro de la carpeta de ejemplos descomprimida en  **Hard\3-Transmisor_4_20mA\Transmisor_4_20mA.pdsprj**
 
 # Operación
 Para controlar el modelo equivalente del transmisor, alcanza con variar el potenciometro RV1 que controla una fuente de corriente. En la parte mas baja de su escala, generará 4mA, mientras que en la mas alta, generará 20mA. Dicha corriente al pasar por la resistencia de 250 Ohms, causará una caida de entre 1 y 5 Volts como máximo.  
