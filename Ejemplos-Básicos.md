@@ -2,7 +2,7 @@
 
 En este ejemplo se podrá ver el funcionamiento básico del una captura. En este ejemplo se elije no usar calibración y dejar los valores en crudo del ADC del microcontrolador del arduino nano utilizado (valores de 0 a 1023 para una entrada de 0 Volt a 5 Volt respectivamente).
 Setear el programa como se muestra a continuación.  
-El archivo de proteus del ejemplo se encuentra en la carpeta **Hard\1-DisenosBasicos\Potenciometro.pdsprj**
+El archivo de proteus y el correspondiente programa del ejemplo se encuentra en la carpeta **Hard\1-DisenosBasicos\Potenciometro.pdsprj**
 
 ### Configuración de calibración.
 
