@@ -1,5 +1,5 @@
 # Descripción
-En el siguiente ejemplo se partirá desde la captura de la señal trabajada en el ejemplo del ECG para generar un sintetizador de señal ECG de calidad profesional con posibilidad de variar la frecuencia cardíaca. Se utilizará la plataforma Arduino, **pero puede utilizarse cualquier tipo de Microcontrolador que se pueda programar en C o C++, como PICs, ESP32, etc.**
+En el siguiente ejemplo se partirá desde la captura de la señal trabajada en el ejemplo del ECG para generar un sintetizador de señal ECG de calidad profesional con posibilidad de variar la frecuencia cardíaca. Se utilizará la plataforma Arduino, **pero puede utilizarse cualquier tipo de Microcontrolador que se pueda programar en C o C++, como PICs, ESP32, etc.**  
 El circuito completo del circuito y la simulación de proteus y el correspondiente programa del ejemplo se encuentra en la carpeta **Hard\8-Sintesis_ECG\Simulador_ECG.pdsprj**
 
 # Procedimiento
@@ -141,4 +141,4 @@ Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podem
 ## Simulando Bradicardia
 Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.
 
-![image](https://github.com/user-attachments/assets/a09e43e4-562d-4add-bb91-da0d90b03e5a)
+![image](https://github.com/user-attachments/assets/83f9be98-f8e6-44d6-b33a-c5a3418cf5f0)
