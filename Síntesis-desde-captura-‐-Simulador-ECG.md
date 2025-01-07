@@ -15,7 +15,7 @@ En este caso se usará ECG_20_Seg_FILTRADO.txt, el cual posee contine una señal
 **Atención:** El ejemplo que muestra el programa en la pantalla de exportación, es para escalados de 8 bits de tablas que entren en RAM del dispositivo (menos de 2KB). El procedimiento que se realiza a continuacion, es para resoluciones mayores (hasta 16 bits) y de tablas grandes que entren en la memoria de programa del dispositivo (32 KB en este caso, es decir como máximo 16.000 muestras de 10 bits).
 Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.
 
-![image](https://github.com/user-attachments/assets/9fd0a26f-5554-44af-86aa-6d243ea98643)
+![image](https://github.com/user-attachments/assets/2a545553-d973-4325-9330-465740eba54f)
 
 **Atención**: Al exportarse la señal, no importa la calibración ni el periodo de muestreo ya que el programa re-escalar buscará una amplitud perfecta para aprovechar al maximo toda la resolución pedida, conservando toda la claidad de la señal original.
 
