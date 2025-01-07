@@ -141,4 +141,4 @@ Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podem
 ## Simulando Bradicardia
 Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.
 
-![image](https://github.com/user-attachments/assets/faa414ba-129d-467e-9855-24cfe9183cfe)
+![image](https://github.com/user-attachments/assets/a09e43e4-562d-4add-bb91-da0d90b03e5a)
