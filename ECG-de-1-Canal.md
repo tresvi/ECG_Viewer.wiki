@@ -1,6 +1,6 @@
 # Descripción
-Circuito de Electrocardiógrafo de 9 entradas canales (6 precordiales + 3 extremidades)
-Ejemplo funcional de una electrocardiógrafo. En esta versión se removieron las etapas de filros activos que suelen distorsionar las señales capturadas. De esta manera se reduce ampliamente la complejidad del circuito. Las etapas removidas suelen filtrar las frecuencias de red electrica, las cuales son las principales fuentes de interferencia. Dicho filtrado será reemplazado por filtrado por software mucho mas agudo.  
+Circuito de Electrocardiógrafo funcional de 9 entradas canales (6 precordiales + 3 extremidades)  
+En esta versión se removieron las etapas de filros activos que suelen distorsionar las señales capturadas. De esta manera se reduce ampliamente la complejidad del circuito. Las etapas removidas suelen filtrar las frecuencias de red electrica, las cuales son las principales fuentes de interferencia. Dicho filtrado será reemplazado por filtrado por software mucho mas agudo.  
 El circuito del ejemplo puede encontrarse dentro de la carpeta de ejemplos descomprimida en **Hard\7-ECG_Basico\ECG_Basico.pdsprj**
 
 ![image](https://github.com/user-attachments/assets/72154544-2654-4edd-bc1a-8ddf8b0bb90f)
