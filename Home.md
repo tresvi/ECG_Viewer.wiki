@@ -16,10 +16,10 @@ Requerimientos:
 * Windows 10 o Superior
 * .NET Framework 4.8 [Descargar](https://go.microsoft.com/fwlink/?linkid=2088631)
 
-| Capturas  | Capturas |
+| Visualizacion y Análisis  | Síntesis de señales |
 |----------|----------|
-|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) | ![image](https://github.com/user-attachments/assets/b88d274b-1a6a-4344-96af-301c83bb0863) |
-|![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e) | ![image](https://github.com/user-attachments/assets/9fd0a26f-5554-44af-86aa-6d243ea98643) |
+|![image](https://github.com/user-attachments/assets/08d9ec57-3848-43e0-8204-3f5dec5c4f16) | ![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e) |
+|![image](https://github.com/user-attachments/assets/b88d274b-1a6a-4344-96af-301c83bb0863) | ![image](https://github.com/user-attachments/assets/9fd0a26f-5554-44af-86aa-6d243ea98643) |
 
 
 ***
@@ -28,7 +28,7 @@ Requerimientos:
 # Uso básico
 La captura se realizará desde el puerto serie. Los datos para capturar en el puerto deberán ser enviados como números enteros con un salto de linea despues del mismo (en arduino con Serial.println(valorEntero)) el valor no necesita tener ningun formato especial.
 ## Configuración del puerto
-Antes de realizar la captura, deberá configurarse el puerto serie desde donde se realizará la misma. Para ello, debajo a la izquierda, se observará la sección de configuración de puerto. En ella se podrá seleccionar cualquier puerto disponible en Windows, seleccionar la velocidad de transmisión y seleccionar el intervalo de muestreo con el cual se enviará la muestra. Este ultimo es sumamente importante, porque en base a este intervalo de muestreo, el sistema calculará los valores de tiempo mostrados en el eje X.  
+Antes de realizar la captura, deberá configurarse el puerto serie desde donde se realizará la misma. Para ello, debajo a la izquierda, se observará la sección de configuración de puerto. En ella se podrá seleccionar el puerto (físico o virtual) disponible en Windows en **donde se haya conectado el dispositivo**, en este caso el Arduino (normalmente **COM4**, pero puede variar), seleccionar la velocidad de transmisión (en este ejemplo **115200**) y seleccionar el intervalo de muestreo con el cual se enviará la muestra (en este caso **100mS**). Este ultimo es sumamente importante, porque en base a este intervalo de muestreo, el sistema calculará los valores de tiempo mostrados en el eje X.  
 
 ![image](https://github.com/user-attachments/assets/d08283cc-c22a-463c-a5c5-537e52fa6244)
 
@@ -71,21 +71,21 @@ Para finalizar la captura, presionar el botón "Finalizar Lectura".
  
 # Índice de la Wiki
 
-- ### [Home](https://github.com/tresvi/ECG_Viewer/wiki)
-- ### [Herramientas Básicas](https://github.com/tresvi/ECG_Viewer/wiki/Herramientas-Basicas)
-- ### [Consola de Filtros Avanzados](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
-- ### [Herramientas de Importación y Exportación de datos](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
+- #### [Home](https://github.com/tresvi/ECG_Viewer/wiki)
+- #### [Herramientas Básicas](https://github.com/tresvi/ECG_Viewer/wiki/Herramientas-Basicas)
+- #### [Consola de Filtros Avanzados](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
+- #### [Herramientas de Importación y Exportación de datos](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
 
 ***
 
-- ### [Ejemplos de Captura](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-captura)
-  - ### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-B%C3%A1sicos)
-  - ### [Termómetro con PT100](Termómetro-con-PT100)
-  - ### [Transmisor 4-20mA](https://github.com/tresvi/ECG_Viewer/wiki/Transmisor-4%E2%80%9020mA)
-  - ### [Tacómetro](https://github.com/tresvi/ECG_Viewer/wiki/Tac%C3%B3metro)
-  - ### [Termómetro con LM35](https://github.com/tresvi/ECG_Viewer/wiki/Term%C3%B3metro-con-LM35)
-  - ### [Horno](https://github.com/tresvi/ECG_Viewer/wiki/Horno)
-  - ### [ECG de 1 Canal](https://github.com/tresvi/ECG_Viewer/wiki/ECG-de-1-Canal)
-- ### [Ejemplos de Síntesis](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-S%C3%ADntesis)
-  - ### [Síntesis desde captura. Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)
-  - ### [Síntesis desde Excel](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-Excel)
+- #### [Ejemplos de Captura](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-captura)
+  - #### [Ejemplos Básicos](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-B%C3%A1sicos)
+  - #### [Termómetro con PT100](Termómetro-con-PT100)
+  - #### [Transmisor 4-20mA](https://github.com/tresvi/ECG_Viewer/wiki/Transmisor-4%E2%80%9020mA)
+  - #### [Tacómetro](https://github.com/tresvi/ECG_Viewer/wiki/Tac%C3%B3metro)
+  - #### [Termómetro con LM35](https://github.com/tresvi/ECG_Viewer/wiki/Term%C3%B3metro-con-LM35)
+  - #### [Horno](https://github.com/tresvi/ECG_Viewer/wiki/Horno)
+  - #### [ECG de 1 Canal](https://github.com/tresvi/ECG_Viewer/wiki/ECG-de-1-Canal)
+- #### [Ejemplos de Síntesis](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-S%C3%ADntesis)
+  - #### [Síntesis desde captura. Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)
+  - #### [Síntesis desde Excel](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-Excel)
