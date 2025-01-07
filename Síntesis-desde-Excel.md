@@ -27,7 +27,7 @@ Desde el programa ECG Viewer utilizar la función de importar desde XLSX para ab
 Una vez abierto dirigirse a la opcion **"Exportar a tabla lenguaje de Prog."** y exportar la tabla a un archivo con los parametros por default (estilo C/C++, salto de linea c/10 valores y escalar para 10 bits), y exportar los datos.
 Al exportar, el programa mostrará una ventana indicando que el proceso finalizó correctamente.  
 
-![image](https://github.com/user-attachments/assets/e044eb12-0efd-4538-b091-0a216c0acf69)
+![image](https://github.com/user-attachments/assets/1e8cfe47-cdc4-4a36-93e4-4e0ddbd17d8e)
 
 ## Paso 4. Crear el programa.
 Crear el programa para el proyecto en el IDE de Arduino (o el que corresponda). Tomar el archivo generado en el paso anterior, abrirlo, copiar la tabla y pegarla al comienzo del mismo, y luego copiar y pegar el codigo que sugirió la pantalla de exportación de Arduino.
@@ -74,27 +74,11 @@ El circuito en proteus es un filtro pasa bajo de 2do orden, el cual como princip
 # Resultados
 
 En el osciloscopio de proteus pueden verse 3 señales:
-* Canal A (amarillo): Señal ECG Original, la cual fue capturada para luego ser sintetizada
-* Canal B (azul): Señal sintetizada en PWM y filtrada. 
-* Canal c (bordó): Señal a la salida del dispoisitivo, luego de pasar por el atenuador/amplificador de salida.  
+* Canal A (amarillo): Señal PWM Original.
+* Canal C (bordó): Señal a la salida del dispoisitivo, luego de pasar por la segunda etapa de filtro
 
-Comparando visualmente puede verse la perfecta similitud de la señal filtrada y su gran calidad.
-![image](https://github.com/user-attachments/assets/6a340463-8896-4dc2-8c16-a64569f6c09e)
+Comparando visualmente puede verse la perfecta gran similitud entre la señal dibujada en Excel y la señal del Canal C, incluso sintetizando en una calidad baja de 8 bits y utilizando 2 etapas de filtrado basico.  
 
-## Simulando Taquicardia
+![image](https://github.com/user-attachments/assets/bf51ec4f-f7ed-4a77-892a-ff19310a7f86)
 
-Si elevamos la frecuencia cardiaca desde el potenciometro correspondiente, podemos ver la simulación de una taquicardia con un notable aumento en la frecuencia de la señal sintetizada.  
-
-![image](https://github.com/user-attachments/assets/0e5a9121-06c7-463d-9e1e-70ad3aaf5483)
-
-
-## Simulando Bradicardia
-Si bajamos la frecuencia cardíaca desde el potenciometro correspondiente, podemos ver la simulación de bradicardia con un notable descenso en la frecuencia de la señal sintetizada.  
-
-![image](https://github.com/user-attachments/assets/15360218-aad0-4083-a7d1-768c619160c6)
-
-
-pero en caso de que la misma posea alguna de las siguientes caracteristicas:
-* Escalada a 8 bits y con un nro. de filas cercano a la memoria RAM del dispositivo (un 80% de la RAM o mas)
-* Escalada a 10 bits y con un nro. de filas cercano a la mitad de la memoria RAM (un 40% de la RAM o mas)
-Se deberá usar la directiva PROGMEM y leer con la función _**pgm_read_byte()**_ en el primer caso y _**pgm_read_word()**_ en el segundo. Ver ejemplo de [Sintesis desde captura - Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)  
+Si bien la calidad obtenida es buena, para aplicaciones mas profesionales, pueden pretenderse calidades mayoresm o bien numeros de muestras muy superiores. En estos casos se recomienda ver la siguiente aplicación [Sintesis desde captura - Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)  
