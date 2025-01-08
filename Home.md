@@ -85,7 +85,7 @@ Para finalizar la captura, presionar el botón "Finalizar Lectura".
   - #### [Tacómetro](https://github.com/tresvi/ECG_Viewer/wiki/Tac%C3%B3metro)
   - #### [Termómetro con LM35](https://github.com/tresvi/ECG_Viewer/wiki/Term%C3%B3metro-con-LM35)
   - #### [Horno](https://github.com/tresvi/ECG_Viewer/wiki/Horno)
-  - #### [ECG de 1 Canal](https://github.com/tresvi/ECG_Viewer/wiki/ECG-de-1-Canal)
+  - #### [Electrocardiógrafo de 9 Canales](https://github.com/tresvi/ECG_Viewer/wiki/ECG-de-9-Canales)
 - #### [Ejemplos de Síntesis](https://github.com/tresvi/ECG_Viewer/wiki/Ejemplos-de-S%C3%ADntesis)
   - #### [Síntesis desde captura. Simulador ECG](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-captura-%E2%80%90-Simulador-ECG)
   - #### [Síntesis desde Excel](https://github.com/tresvi/ECG_Viewer/wiki/S%C3%ADntesis-desde-Excel)
