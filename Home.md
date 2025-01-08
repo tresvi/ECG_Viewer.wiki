@@ -42,7 +42,7 @@ Y asegurarse que la opción **"Usar valores en crudo recibidos por el puerto"** 
 
 ## Ejemplo de código básico para Arduino
 Se muestra a continuación la forma básica de enviar datos al programa. Este ejemplo esta pensado para compilar en el IDE de Arduino, pero basicamente puede ser replicado en cualquier plataforma siempre y cuando se respete el formato de los datos: NroEntero, seguido de un salto de línea.
-Obserbar como el valor de la función delay() coincide con el valor configurado en el programa como T.Muestreo.
+Observar como el valor de la función delay() coincide con el valor configurado en el programa como T.Muestreo.
 
 ```cpp
 long valor=0;
