@@ -7,7 +7,7 @@ Initially designed for **electrocardiographic and biomedical signals**, the proj
 * **Capture.** Allows capturing data sent through the serial port (physical or virtual) to be plotted in real-time.
 * **Visualization and Editing.** Enables manipulation, editing, and performing measurements and inspection of captured signals.
 * **Filtering.** Uses digital filtering algorithms to enhance signals via software, eliminating the need for hardware filtering, which complicates circuits and introduces signal distortions.
-* **Signal synthesis.** Includes tools that greatly assist in the creation of low-frequency signal generation hardware, whether from captured signals or those created using**Notepad** or **Microsoft Excel**. Designed for any architecture with a **C** or **C++** compiler (ATMEGA, ESP32, PIC, etc.).
+* **Signal synthesis.** Includes tools that greatly assist in the creation of low-frequency signal generation hardware, whether from captured signals or those created using **Notepad** or **Microsoft Excel**. Designed for any architecture with a **C** or **C++** compiler (ATMEGA, ESP32, PIC, etc.).
 
 
 **[Download the latest version](https://github.com/tresvi/ECG_Viewer/releases )**  
