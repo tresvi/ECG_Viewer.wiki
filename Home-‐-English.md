@@ -72,7 +72,6 @@ To finish the capture, press the "Fin de Captura" button.
  
 # Wiki Index
 
-- #### [Home](https://github.com/tresvi/ECG_Viewer/wiki)
 - #### [Basic Tools](https://github.com/tresvi/ECG_Viewer/wiki/Herramientas-Basicas)
 - #### [Advanced Filters Console](https://github.com/tresvi/ECG_Viewer/wiki/2%E2%80%90Consola-de-Filtros-Avanzados)
 - #### [Data Import and Export Tools](https://github.com/tresvi/ECG_Viewer/wiki/3%E2%80%90Herramientas-de-Importaci%C3%B3n-y-Exportaci%C3%B3n-de-datos)
